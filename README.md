@@ -15,3 +15,10 @@ Website or moving an existing `app-ads.txt`; no domain migration is performed by
 
 The developer/contact and disclosures must stay consistent with the shipped app and its
 Google Play declarations. Update the displayed policy date when its content changes.
+
+## iPhone
+
+- [iOS privacy policy](ios.html) covers iPhone data and ad choices.
+- [iOS support](ios-support.html) includes ad reporting and privacy contacts.
+
+Both pages use the shared stylesheet. Keep the Android URLs and disclosures independent.
